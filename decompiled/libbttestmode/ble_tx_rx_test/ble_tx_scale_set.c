@@ -1,8 +1,8 @@
 /*
- * Last changed at upstream commit d8e2d8760cf6396978a59b6e807c493fe4d2d160
- * https://github.com/espressif/esp-phy-lib/commit/d8e2d8760cf6396978a59b6e807c493fe4d2d160
- * Upstream date: 2025-11-18 19:35:51 +0800
- * Upstream subject: support H4 BETA5 libphy
+ * Last changed at upstream commit cecd9b993c353e8c14f8f48f28a9e8aa9ab6ae83
+ * https://github.com/espressif/esp-phy-lib/commit/cecd9b993c353e8c14f8f48f28a9e8aa9ab6ae83
+ * Upstream date: 2026-12-07 10:43:32 +0800
+ * Upstream subject: support h4eco2 test
  * Source: libbttestmode -> ble_tx_rx_test.o -> ble_tx_scale_set
  *
  * (C) Espressif, Apache License 2.0.
@@ -21,7 +21,7 @@ void ble_tx_scale_set(int param_1,int param_2,int param_3)
   uint uVar4;
   
   iVar1 = 0x962;
-  uVar3 = (byte)ch_map2[param_1] + 0x962;
+  uVar3 = (byte)(&ch_map2)[param_1] + 0x962;
   if ((0x97d < uVar3) && (iVar1 = 0x97e, 0x997 < uVar3)) {
     iVar1 = 0x998;
   }

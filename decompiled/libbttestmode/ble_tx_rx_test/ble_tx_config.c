@@ -1,8 +1,8 @@
 /*
- * Last changed at upstream commit b3bc6fbd9714a6638da8b1958e3f7af08532ecc7
- * https://github.com/espressif/esp-phy-lib/commit/b3bc6fbd9714a6638da8b1958e3f7af08532ecc7
- * Upstream date: 2026-03-18 11:37:56 +0800
- * Upstream subject: support h4eco1, phy=89ae914
+ * Last changed at upstream commit cecd9b993c353e8c14f8f48f28a9e8aa9ab6ae83
+ * https://github.com/espressif/esp-phy-lib/commit/cecd9b993c353e8c14f8f48f28a9e8aa9ab6ae83
+ * Upstream date: 2026-12-07 10:43:32 +0800
+ * Upstream subject: support h4eco2 test
  * Source: libbttestmode -> ble_tx_rx_test.o -> ble_tx_config
  *
  * (C) Espressif, Apache License 2.0.
@@ -58,7 +58,7 @@ void ble_tx_config(undefined1 param_1,ushort param_2,int param_3)
       }
     }
   }
-  DAT_0001136d = (char)param_2;
+  DAT_000113b5 = (char)param_2;
   _DAT_600c1830 = &_LANCHOR2;
   return;
 }
